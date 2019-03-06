@@ -6,11 +6,12 @@ temp-report is a small project to monitor the temperature of a room and report t
 
 ## Installation:
   * `git clone https://github.com/Dragon8oy/temp-report.git` - Download the code
-  * `sudo pip3.6 install w1thermsensor` - Install dependencies
-  * `sudo apt install tmux`
+  * `sudo pip3.6 install w1thermsensor && sudo apt install tmux` - Install dependencies
 
 ## Commands:
+
   * `tmux att -t temp_report`: Connect to the tmux session and view temperatures
+
 - ### Arguments:
    * `python3.6 temp.py -h`: View the argument help page for the program
    * `python3.6 temp.py -c`: Create a new config file for the program
@@ -19,6 +20,14 @@ temp-report is a small project to monitor the temperature of a room and report t
    * `python3.6 temp.py -p`: Update the password for the sender address used
 
 ## Files and uses:
+
+ - #### temp.py : Main program
+ - #### listener.py : Python script to reply to inbound emails
+ - #### data_edit.py : Python script to edit csv
+ - #### addresses.csv : File for storing recipient addresses
+ - #### sender.csv : File for storing sender credentials
+ - #### config.csv : File for storing configs
+ - #### temps.log : File for temperature logging
 
 ## Dependencies:
 
