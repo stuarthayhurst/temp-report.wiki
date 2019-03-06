@@ -1,0 +1,34 @@
+# **Welcome to the temp-report wiki!**
+
+## Description:
+
+temp-report is a small project to monitor the temperature of a room and report the temperature to a list of users via email. It also supports replying to emails sent to it, logging and sending to users based off of a database.
+
+## Installation:
+  * `git clone https://github.com/Dragon8oy/temp-report.git` - Download the code
+  * `sudo pip3.6 install w1thermsensor` - Install dependencies
+  * `sudo apt install tmux`
+
+## Commands:
+  * `tmux att -t temp_report`: Connect to the tmux session and view temperatures
+- ### Arguments:
+   * `python3.6 temp.py -h`: View the argument help page for the program
+   * `python3.6 temp.py -c`: Create a new config file for the program
+   * `python3.6 temp.py -a`: View, edit, add or delete lines of the address list
+   * `python3.6 temp.py -s`: Change the sender address for the alert
+   * `python3.6 temp.py -p`: Update the password for the sender address used
+
+## Files and uses:
+
+## Dependencies:
+
+- ### Python / Pip
+  * Python 3.6+
+  * w1thermsensor
+
+- ### Source / Package Manager
+  * Tmux
+
+### Wiring Diagram:
+
+![alt text](https://farm5.staticflickr.com/4215/35139160190_cea3435a09_b_d.jpg)
