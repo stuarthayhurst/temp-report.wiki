@@ -6,7 +6,7 @@ temp-report is a small project to monitor the temperature of a room and report t
 
 ## Installation:
   * `git clone https://github.com/Dragon8oy/temp-report.git` - Download the code
-  * `sudo pip3.6 install w1thermsensor && sudo apt install tmux` - Install dependencies
+  * `sudo pip3.6 install w1thermsensor matplotlib && sudo apt install tmux` - Install dependencies
 
 ## Commands:
 
@@ -34,6 +34,7 @@ temp-report is a small project to monitor the temperature of a room and report t
 - ### Python / Pip
   * Python 3.6+
   * w1thermsensor
+  * matplotlib
 
 - ### Source / Package Manager
   * Tmux
