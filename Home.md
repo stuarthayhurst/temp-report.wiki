@@ -18,6 +18,8 @@ temp-report is a small project to monitor the temperature of a room and report t
    * `python3.6 temp.py -a`: View, edit, add or delete lines of the address list
    * `python3.6 temp.py -s`: Change the sender address for the alert
    * `python3.6 temp.py -p`: Update the password for the sender address used
+   * `python3.6 temp.py -n`: Change the name of the sender
+   
 
 ## Files and uses:
 
@@ -42,3 +44,4 @@ temp-report is a small project to monitor the temperature of a room and report t
 ### Wiring Diagram:
 
 ![alt text](https://farm5.staticflickr.com/4215/35139160190_cea3435a09_b_d.jpg)
+- Diagram credit: [Les Pounder](https://bigl.es/author/les/ "Les Pounder")
