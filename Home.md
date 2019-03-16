@@ -2,34 +2,37 @@
 
 ## Description:
 
-temp-report is a small project to monitor the temperature of a room and report the temperature to a list of users via email. It also supports replying to emails sent to it, logging and sending to users based off of a database.
+temp-report is a small project to monitor the temperature of a room and report the temperature to a list of users via email. It also supports replying to emails sent to it, logging and sending to users based off of keywords send in the subject or a database.
 
 ## Installation:
   * `git clone https://github.com/Dragon8oy/temp-report.git` - Download the code
-  * `sudo pip3.6 install w1thermsensor matplotlib && sudo apt install tmux` - Install dependencies
+  * `sudo pip3.6 install w1thermsensor matplotlib pillow && sudo apt install tmux` - Install dependencies
 
 ## Commands:
 
-  * `tmux att -t temp_report`: Connect to the tmux session and view temperatures
+  * `tmux att -t temp_report` : Connect to the tmux session and view temperatures
 
 - ### Arguments:
-   * `python3.6 temp.py -h`: View the argument help page for the program
-   * `python3.6 temp.py -c`: Create a new config file for the program
-   * `python3.6 temp.py -a`: View, edit, add or delete lines of the address list
-   * `python3.6 temp.py -s`: Change the sender address for the alert
-   * `python3.6 temp.py -p`: Update the password for the sender address used
-   * `python3.6 temp.py -n`: Change the name of the sender
+   * `python3.6 temp.py -h` : View the argument help page for the program
+   * `python3.6 temp.py -c` : Create a new config file for the program
+   * `python3.6 temp.py -cs`: Update the config with any missing lines
+   * `python3.6 temp.py -a` : View, edit, add or delete lines of the address list
+   * `python3.6 temp.py -s` : Change the sender address for the alert
+   * `python3.6 temp.py -p` : Update the password for the sender address used
+   * `python3.6 temp.py -n` : Change the name of the sender
    
 
 ## Files and uses:
 
- - #### temp.py : Main program
- - #### listener.py : Python script to reply to inbound emails
- - #### data_edit.py : Python script to edit csv
- - #### addresses.csv : File for storing recipient addresses
- - #### sender.csv : File for storing sender credentials
- - #### config.csv : File for storing configs
- - #### temps.log : File for temperature logging
+ - #### temp.py          : Main program
+ - #### listener.py      : Python script to reply to inbound emails
+ - #### graph.py         : Generates a graph of the most recent temperatures
+ - #### data_edit.py     : Python script to edit csv
+ - #### addresses.csv    : File for storing recipient addresses
+ - #### sender.csv       : File for storing sender credentials
+ - #### config.csv       : File for storing configs
+ - #### temp-records.csv : Stores highest and lowest temperature recorded
+ - #### temps.log        : File for temperature logging
 
 ## Dependencies:
 
@@ -37,6 +40,7 @@ temp-report is a small project to monitor the temperature of a room and report t
   * Python 3.6+
   * w1thermsensor
   * matplotlib
+  * pillow
 
 - ### Source / Package Manager
   * Tmux
