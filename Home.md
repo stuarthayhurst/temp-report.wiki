@@ -8,9 +8,11 @@ temp-report is a small project to monitor the temperature of a room and report t
   * `git clone https://github.com/Dragon8oy/temp-report.git` - Download the code
   * `sudo pip3.6 install w1thermsensor matplotlib pillow && sudo apt install tmux` - Install dependencies
 
-## Commands:
+## Commands and notes:
 
   * `tmux att -t temp_report` : Connect to the tmux session and view temperatures
+  * Make sure OneWire is enabled
+  * Add 'Scatter' or 'Line' to change the graph type the program replies with on that email
 
 - ### Arguments:
    * `python3.6 temp.py -h` : View the argument help page for the program
