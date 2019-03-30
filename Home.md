@@ -22,7 +22,8 @@ temp-report is a small project to monitor the temperature of a room and report t
    * `python3.6 temp.py -s` : Change the sender address for the alert
    * `python3.6 temp.py -p` : Update the password for the sender address used
    * `python3.6 temp.py -n` : Change the name of the sender
-   
+   * `python3.6 graph.py [int]` :Optional integer number of readings to plot
+  
 
 ## Files and uses:
 
