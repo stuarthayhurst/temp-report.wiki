@@ -5,6 +5,7 @@
 temp-report is a small project to monitor the temperature of a room and report the temperature to a list of users via email. It also supports replying to emails sent to it, logging and sending to users based off of keywords send in the subject.
 
 ## Installation:
+  * `git clone https://github.com/Dragon8oy/temp-report.git`
   * `./install.sh`
 - ### OR:
   * Make sure to install as `pi` in `/home/pi`
