@@ -2,27 +2,37 @@
 
 ## Description:
 
-temp-report is a small project to monitor the temperature of a room and report the temperature to a list of users via email. It also supports replying to emails sent to it, logging and sending to users based off of keywords send in the subject or a database.
+temp-report is a small project to monitor the temperature of a room and report the temperature to a list of users via email. It also supports replying to emails sent to it, logging and sending to users based off of keywords send in the subject.
 
 ## Installation:
+  * `./install.sh`
+- ### OR:
+  * Make sure to install as `pi` in `/home/pi`
+  * Make sure OneWire is enabled
   * `git clone https://github.com/Dragon8oy/temp-report.git` - Download the code
-  * `sudo pip3.6 install w1thermsensor matplotlib pillow && sudo apt install tmux` - Install dependencies
+  * `sudo pip3 install w1thermsensor matplotlib pillow numpy cython setuptools && sudo apt install tmux htop libopenblas-base libopenblas-dev gfortran gcc -y` - Install dependencies and build dependencies
+  * If you have under 1GB free ram: `sudo /bin/dd if=/dev/zero of=/var/swap.temp bs=1M count=1024 && sudo /sbin/mkswap /var/swap.temp && sudo chmod 600 /var/swap.temp && sudo /sbin/swapon /var/swap.temp`
+  * `git clone https://github.com/scipy/scipy.git && cd scipy && python3 setup.py build && sudo python3 setup.py install && cd ../ && rm -rf scipy`
+  * `sudo swapoff /var/swap.temp && sudo rm /var/swap.temp`
+  * `python3 temp.py -c`
+  * `rm -rf install/`
+  * Add your credentials for emailing and email addresses you want to send temperatures to to the mailing list
 
 ## Commands and notes:
 
-  * `tmux att -t temp_report` : Connect to the tmux session and view temperatures
+  * `tmux att -t temp_report` : Connect to the tmux session for the automated email and view temperatures
+  * `tmux att -t temp_listener` : Connect to the tmux session for the automated reply bot and view any errors
   * Make sure OneWire is enabled
-  * Add 'Scatter' or 'Line' to change the graph type the program replies with on that email
 
 - ### Arguments:
-   * `python3.6 temp.py -h` : View the argument help page for the program
-   * `python3.6 temp.py -c` : Create a new config file for the program
-   * `python3.6 temp.py -cs`: Update the config with any missing lines
-   * `python3.6 temp.py -a` : View, edit, add or delete lines of the address list
-   * `python3.6 temp.py -s` : Change the sender address for the alert
-   * `python3.6 temp.py -p` : Update the password for the sender address used
-   * `python3.6 temp.py -n` : Change the name of the sender
-   * `python3.6 graph.py [int]` :Optional integer number of readings to plot
+   * `python3 temp.py -h` : View the argument help page for the program
+   * `python3 temp.py -c` : Create a new config file for the program
+   * `python3 temp.py -cs`: Update the config with any missing lines
+   * `python3 temp.py -a` : View, edit, add or delete lines of the address list
+   * `python3 temp.py -s` : Change the sender address for the alert
+   * `python3 temp.py -p` : Update the password for the sender address used
+   * `python3 temp.py -n` : Change the name of the sender
+   * `python3 graph.py [int]` :Optional integer number of readings to plot
   
 
 ## Files and uses:
@@ -44,9 +54,23 @@ temp-report is a small project to monitor the temperature of a room and report t
   * w1thermsensor
   * matplotlib
   * pillow
+  * scipy
 
 - ### Source / Package Manager
   * Tmux
+-   #### Recommended:
+    * Htop
+
+- ### Build:
+-   #### Python / Pip:
+    * numpy - required for scipy after build
+    * cython
+    * setuptools
+
+-   #### Source / Package Manager:
+    * libopenblas-base, libopenblas-dev
+    * gcc
+    * gfortran
 
 ### Wiring Diagram:
 
