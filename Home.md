@@ -8,7 +8,6 @@ temp-report is a small project to monitor the temperature of a room and report t
   * `git clone https://github.com/Dragon8oy/temp-report.git`
   * `./install.sh`
 - ### OR:
-  * Make sure to install as `pi` in `/home/pi`
   * Make sure OneWire is enabled
   * `git clone https://github.com/Dragon8oy/temp-report.git` - Download the code
   * `sudo pip3 install w1thermsensor matplotlib pillow numpy cython setuptools && sudo apt install tmux htop libopenblas-base libopenblas-dev gfortran gcc -y` - Install dependencies and build dependencies
@@ -44,6 +43,8 @@ temp-report is a small project to monitor the temperature of a room and report t
  - #### listener.py      : Python script to reply to inbound emails
  - #### graph.py         : Generates a graph of the most recent temperatures
  - #### data_edit.py     : Python script to edit csv
+ - #### autostart.sh     : A handler for the systemd jobs
+ - #### install.sh       : Installs the program and it's dependencies
  - #### addresses.csv    : File for storing recipient addresses
  - #### sender.csv       : File for storing sender credentials
  - #### config.csv       : File for storing configs
