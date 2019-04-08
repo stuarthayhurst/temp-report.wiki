@@ -16,8 +16,7 @@ temp-report is a small project to monitor the temperature of a room and report t
   * `sudo swapoff /var/swap.temp && sudo rm /var/swap.temp`
   * `python3 temp.py -c`
   * `rm -rf install/`
-  * Add `@reboot tmux new-session -d -s temp_report 'cd /home/pi/temp-report && /usr/bin/python3 temp.py; exec bash -i'` to `crontab -e` to have the program start on boot
-  * Add `@reboot tmux new-session -d -s temp_listener 'cd /home/pi/temp-report && /usr/bin/python3 listener.py; exec bash -i'` to `crontab -e` to have the email reply bot start on boot
+  * `./install.sh -s`
   * Add your credentials for emailing and email addresses you want to send temperatures to to the mailing list
 
 ## Commands and notes:
