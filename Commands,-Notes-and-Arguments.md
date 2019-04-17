@@ -4,6 +4,7 @@
 - Use `tmux att -t temp_report` to view the program
 - Use `tmux att -t temp_listener` to view the email reply bot
 - Use `tmux att -t temp_log` to view the automatic temperature log
+- Use `tmux att -t temp_web` to view the web frontend log
 - Run `./install.sh -s` to allow the program to start on boot
 - After an update, run `python3 temp.py -cs` to update the config with any new lines
 - You can use `./import.sh -h` to import and export csv files
