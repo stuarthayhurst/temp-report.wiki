@@ -4,6 +4,7 @@
   * graph.py         : Generates a graph of the most recent temperatures
   * data_edit.py     : Python script to edit csv
   * tempreport.py    : Shared functions for scripts
+  * tempweb.py       : Python script to start the web frontend with Flask
   * autostart.sh     : A handler for the systemd jobs
   * install.sh       : Installs the program and it's dependencies
   * import.sh        : Allows importing and exporting files between machines
