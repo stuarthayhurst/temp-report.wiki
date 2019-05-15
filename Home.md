@@ -28,7 +28,8 @@ optional arguments:
   -s START, --start START
                         Start date YYYY/MM/DD-HH:MM
   -e END, --end END     End date YYYY/MM/DD-HH:MM
-  -d DUR, --dur DUR     Duration: Hours, Days, Weeks, e.g. 2W for 2 weeks```
+  -d DUR, --dur DUR     Duration: Hours, Days, Weeks, e.g. 2W for 2 weeks
+```
 
 ### Wiring Diagram:
 
