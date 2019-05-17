@@ -16,6 +16,7 @@ temp-report is a small project to monitor the temperature of a room and report t
 - After an update, run `python3 temp.py -cs` to update the config with any new lines
 - You can use `./import.sh -h` to import and export csv files
 - Graph can analyse the log as a stand alone `python3 graph.py --start 2019/04/11-00:00 --dur 1w`
+- **A Pi 3 or better is strongly recommended**
 
 ```
 usage: Graph.py charts range of times from a temperature log
