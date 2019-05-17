@@ -19,7 +19,6 @@
    * `python3 temp.py -s` : Change the sender address for the alert
    * `python3 temp.py -p` : Update the password for the sender address used
    * `python3 temp.py -n` : Change the name of the sender
-   * `python3 graph.py [int]` :Optional integer number of readings to plot
 
   #### Bash:
    * `./install.sh -h` : Display help page and exit
@@ -32,3 +31,19 @@
    * `./import.sh -i` : Import configs, sender credentials and recipient addresses
    * `./import.sh -t` : Export temps.log aswell
    * `./import.sh -s` : Send export.zip to another machine on the local network
+
+- Graph can analyse the log as a stand alone `python3 graph.py --start 2019/04/11-00:00 --dur 1w`
+
+```
+usage: Graph.py charts range of times from a temperature log
+       [-h] [-l LINES] [-s START] [-e END] [-d DUR]
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -l LINES, --lines LINES
+                        Number of tailing log lines to plot
+  -s START, --start START
+                        Start date YYYY/MM/DD-HH:MM
+  -e END, --end END     End date YYYY/MM/DD-HH:MM
+  -d DUR, --dur DUR     Duration: Hours, Days, Weeks, e.g. 2W for 2 weeks
+```
