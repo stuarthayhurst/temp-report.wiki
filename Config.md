@@ -7,4 +7,3 @@
 | threshold_max     	| 30            	| Maximum temperature in the range                                     	|
 | threshold_min     	| -1            	| Minimum temperature in the range                                     	|
 | graph_point_count 	| 12            	| Amount of points to plot on the graph                                	|
-| record_reset      	| 24            	| Time in hours before the highest and lowest temperatures recorded are ignored 	|
