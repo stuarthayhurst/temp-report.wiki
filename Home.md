@@ -17,6 +17,7 @@ temp-report is a small project to monitor the temperature of a room and report t
 - You can use `./import.sh -h` to import and export csv files
 - Graph can analyse the log as a stand alone `python3 graph.py --start 2019/04/11-00:00 --dur 1w`
 - **A Pi 3 or better is strongly recommended**
+- Trigger a reply email by emailing the address used on the program with the subject 'Last x hours/days/weeks' or 'Temps'
 
 ### Wiring Diagram:
 
